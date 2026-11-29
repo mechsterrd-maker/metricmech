@@ -240,3 +240,15 @@ pages:
   impressions: 258
   added: '2026-11-01'
   status: todo
+- url: https://metricmech.com/calculators/press-fit
+  reason: striking-distance
+  position: 21.2
+  impressions: 390
+  added: '2026-11-29'
+  status: todo
+- url: https://metricmech.com/articles/iso-2768-general-tolerances
+  reason: low-ctr
+  position: 7.5
+  impressions: 167
+  added: '2026-11-29'
+  status: todo
