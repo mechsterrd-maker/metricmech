@@ -252,3 +252,9 @@ pages:
   impressions: 167
   added: '2026-11-29'
   status: todo
+- url: https://metricmech.com/articles/gear-module-pitch-diameter-calculation
+  reason: low-ctr
+  position: 6.1
+  impressions: 47
+  added: '2026-12-20'
+  status: todo
